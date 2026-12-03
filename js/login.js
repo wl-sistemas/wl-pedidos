@@ -6,7 +6,7 @@
   const { $, esc } = U;
   const C = window.WL_CONFIG || {};
 
-  $("#marca").textContent = C.nomeSistema || "WL Pedidos";
+  $("#marca").textContent = C.nomeSistema || "Come Mais";
   if (WL.demo) {
     const dica = document.createElement("p");
     dica.className = "aviso";

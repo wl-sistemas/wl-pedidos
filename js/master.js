@@ -18,7 +18,7 @@
       return;
     }
 
-    $("#marca").textContent = C.nomeSistema || "WL Pedidos";
+    $("#marca").textContent = C.nomeSistema || "Come Mais";
     $("#btnSair").onclick = async () => { await WL.sair(); location.href = "login.html"; };
 
     $("#nNome").addEventListener("input", () => {

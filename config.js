@@ -9,7 +9,7 @@
 window.WL_CONFIG = {
   supabaseUrl: "https://sjhsprvfmxjpbpcqinhm.supabase.co",
   supabaseKey: "sb_publishable_O5RAADXZnLb050H5lDKQmA_41XJKQBR",
-  nomeSistema: "WL Pedidos",
+  nomeSistema: "Come Mais",
   empresa: "WL Sistemas",
   suporteWhatsapp: "43999763864"
 };

@@ -115,7 +115,7 @@
     }
 
     const C = window.WL_CONFIG || {};
-    $("#rodapeWL").textContent = "Cardápio digital feito com " + (C.nomeSistema || "WL Pedidos");
+    $("#rodapeWL").textContent = "Cardápio digital feito com " + (C.nomeSistema || "Come Mais");
     $("#rodapeWL").href = U.linkWhatsapp(C.suporteWhatsapp,
       "Olá! Vi o cardápio digital da " + loja.nome + " e quero um para a minha loja.");
   }
